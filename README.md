@@ -1,0 +1,2 @@
+# Szeiko
+open source 
